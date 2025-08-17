@@ -1,0 +1,394 @@
+ * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+         font-family: "League Spartan", sans-serif;
+        
+    }
+    .custom-header {
+        background-color: #D99A6C;
+        padding: 10px 0;
+        position: fixed;
+        z-index: 1000; 
+        width: 100%;
+    }
+    /* Logo */
+    .custom-logo img {
+        width: 150px;
+        height: 100px;
+        object-fit: contain;
+    }
+    /* Navigation */
+    .custom-nav .nav-link {
+        color: black;
+        font-weight: 500;
+        margin-left: 45px;
+        padding-bottom: 1px;
+        font-size: 20px;
+    }
+    .custom-nav .nav-link.active {
+        border-bottom: 3px solid black;
+    }
+    /* Search Bar */
+    .custom-search {
+        width: 650px;
+        margin: 10px auto 0;
+        position: relative;
+
+    }
+    .custom-search i {
+        position: absolute;
+        top: 50%;
+        left: 15px;
+        transform: translateY(-50%);
+        color: grey;
+        font-size: 18px;
+    }
+    .custom-search input {
+        padding-left: 100px; /* space for icon + margin */
+        border-radius: 15px;
+        margin-top: 20px;
+    }
+    /* Icons Section */
+    .custom-icons i {
+        font-size: 20px;
+        color: black;
+        margin-left: 20px;
+        cursor: pointer;
+    }
+    .custom-icons {
+        margin-right: 90px;
+    }
+    /* Login Button */
+    .custom-login-btn {
+        width: 150px;
+        background-color: gold;
+        color:black;
+        border: none;
+        padding: 8px;
+        margin-right: 65px;
+        font-weight: 500;
+        margin-top: 10px;
+        border-radius: 15px;
+    }
+    .custom-login-btn a{
+        text-decoration: none;
+        color: black;
+    }
+
+    .custom-login-btn:hover{
+        background-color:rgb(255, 238, 140);
+        border: 1px solid goldenrod;
+    }
+    /* Toggle Button */
+    .navbar-toggler {
+        border: 2px solid black;
+        padding: 4px 6px;
+    }
+    .navbar-toggler-icon {
+        background-image: none;
+    }
+    .navbar-toggler-icon::before,
+    .navbar-toggler-icon::after,
+    .navbar-toggler-icon div {
+        content: '';
+        display: block;
+        height: 2px;
+        background-color: black;
+        margin: 5px 0;
+    }
+    /* Responsive */
+    @media (max-width: 992px) {
+        .custom-search {
+            width: 100%;
+        }
+        .custom-icons {
+            margin-top: 10px;
+        }
+    }
+    /* Tablets and below */
+@media (max-width: 992px) {
+    .custom-search {
+        width: 100%;
+        margin-top: 15px;
+    }
+    .custom-nav .nav-link {
+        margin-left: 15px;
+    }
+    .custom-icons {
+        margin-right: 0;
+        margin-top: 15px;
+    }
+    .custom-login-btn {
+        margin-right: 0;
+        width: 140px;
+    }
+}
+
+/* Small tablets and large phones */
+@media (max-width: 768px) {
+    .custom-logo img {
+        width: 120px;
+        height: 80px;
+    }
+    .custom-search input {
+        padding-left: 60px; /* reduce padding for smaller screens */
+    }
+    .custom-search {
+        margin-top: 10px;
+    }
+    .custom-icons i {
+        margin-left: 15px;
+    }
+}
+
+/* Extra small phones */
+@media (max-width: 576px) {
+    .custom-logo img {
+        width: 100px;
+        height: 70px;
+    }
+    .custom-search {
+        width: 100%;
+        margin-top: 8px;
+    }
+    .custom-search input {
+        padding-left: 45px;
+    }
+    .custom-login-btn {
+        width: 120px;
+        font-size: 14px;
+        padding: 6px;
+    }
+    .custom-icons i {
+        font-size: 18px;
+        margin-left: 10px;
+    }
+}
+/* ======================================================================= */
+.log1 {
+  padding: 60px 0;
+  color: black;
+  padding-top: 150px;
+}
+
+.log1-wrapper {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Top Login/Register Section */
+.log1-top {
+  display: flex;
+  width: 100%;
+  height: 80px;
+  position: relative;
+}
+
+.log1-left,
+.log1-right {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.log1-left {
+  background: orange;
+  color: white;
+}
+
+.log1-right {
+  border: 2px solid orange;
+  background: white;
+  color: orange;
+}
+
+.log1-left-content,
+.log1-right-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Divider Shape */
+.log1-divider {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 40px;
+  background: white;
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+/* Layout Below */
+.log1-layout {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  gap: 30px;
+  margin-top: 50px;
+  align-items: start;
+}
+
+/* Form */
+.log1-formbox {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 80%;
+  margin-top: 60px;
+}
+
+.log1-label {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: black;
+  
+}
+
+.log1-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid grey;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.log1-button {
+  width: 100%;
+  padding: 12px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  background: gold;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-top: 30px;
+}
+
+.log1-button:hover {
+  background:rgb(255, 255, 172);
+  border: 1px solid gold;
+  color: black;
+}
+
+.log1-forgot {
+  font-size: 1.2rem;
+  color: orange;
+  cursor: pointer;
+}
+
+.log1-register {
+  font-size: 1.2rem;
+}
+
+.log1-register span {
+  color: orange;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Image */
+.log1-imagebox {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.log1-img {
+  width: 500px;
+  height:500px;
+  object-fit: fill;
+  display: block;
+}
+/* Tablets (≤ 992px) */
+@media (max-width: 992px) {
+  .log1-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .log1-formbox {
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .log1-img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+
+  .log1-left-content,
+  .log1-right-content {
+    font-size: 1rem;
+  }
+}
+
+/* Mobile (≤ 768px) */
+@media (max-width: 768px) {
+  .log1-top {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .log1-left,
+  .log1-right {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .log1-divider {
+    display: none; /* Hide polygon divider on mobile */
+  }
+
+  .log1-formbox {
+    margin-top: 20px;
+    gap: 12px;
+  }
+
+  .log1-label {
+    font-size: 1rem;
+  }
+
+  .log1-input,
+  .log1-button {
+    font-size: 1rem;
+    padding: 10px;
+  }
+
+  .log1-forgot,
+  .log1-register {
+    font-size: 1rem;
+  }
+}
+
+/* Extra Small Devices (≤ 480px) */
+@media (max-width: 480px) {
+  .log1-wrapper {
+    width: 95%;
+  }
+
+  .log1-img {
+    height: 250px;
+  }
+
+  .log1-button {
+    font-size: 0.95rem;
+    padding: 10px;
+  }
+
+  .log1-label {
+    font-size: 0.95rem;
+  }
+}

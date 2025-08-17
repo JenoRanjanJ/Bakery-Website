@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="login.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<!-- Google Fonts: League Spartan (variable 100–900) -->
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+<header class="custom-header">
+    <div class="container-fluid">
+        <nav class="navbar navbar-expand-lg p-0">
+            <!-- Left Section: Logo -->
+            <a class="navbar-brand custom-logo" href="#">
+                <img src="assets/logo.PNG" alt="Logo">
+            </a>
+
+            <!-- Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon">
+                    <div></div>
+                </span>
+            </button>
+
+            <!-- Collapsible Menu -->
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <!-- Middle Section: Navigation + Search -->
+                <div class="mx-auto text-center">
+                    <!-- Navigation -->
+                    <ul class="navbar-nav custom-nav justify-content-center">
+                        <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">ABOUT US</a></li>
+                        <li class="nav-item"><a class="nav-link" href="products.html">OUR PRODUCTS</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog.html">BLOG</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT US</a></li>
+                    </ul>
+                    <!-- Search -->
+                    <div class="custom-search">
+                        <i class="fa fa-search"></i>
+                        <input type="text" class="form-control" placeholder="Search...">
+                    </div>
+                </div>
+
+                <!-- Right Section: Icons + Login -->
+                <div class="text-center text-lg-end ms-lg-auto">
+                    <div class="custom-icons mb-2">
+                        <i class="fa-regular fa-heart"></i>
+                        <i class="fa-regular fa-bell"></i>
+                        <i class="fa-solid fa-bag-shopping"></i>
+                    </div>
+                    <button class="custom-login-btn"><a href="login.html">LOGIN</a></button>
+                </div>
+            </div>
+        </nav>
+    </div>
+</header>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<!-- ================================================================================================================ -->
+ <div class="log1">
+  <div class="log1-wrapper">
+
+    <!-- Top Login/Register Section -->
+    <div class="log1-top">
+      <div class="log1-left">
+        <div class="log1-left-content">
+          <span class="log1-icon">🔑</span>
+          <span class="log1-text">Login</span>
+        </div>
+      </div>
+
+      <!-- Polygon divider -->
+      <div class="log1-divider"></div>
+
+      <div class="log1-right">
+        <div class="log1-right-content">
+          <span class="log1-icon-right">👤</span>
+          <span class="log1-text">Register</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Form Section -->
+    <div class="log1-layout">
+      <!-- Left Form -->
+      <div class="log1-formbox">
+        <label class="log1-label">E-mail</label>
+        <input type="email" placeholder="Enter your email" class="log1-input">
+
+        <label class="log1-label">Password</label>
+        <input type="password" placeholder="Enter your password" class="log1-input">
+
+        <button class="log1-button">Login</button>
+
+        <p class="log1-forgot">Lost your password?</p>
+        <p class="log1-register">Don't Have An Account? <span>Register</span></p>
+      </div>
+
+      <!-- Right Image -->
+      <div class="log1-imagebox">
+        <img src="assets/login1.PNG" alt="login image" class="log1-img">
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
